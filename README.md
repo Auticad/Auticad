@@ -1,4 +1,4 @@
-# About me
+# Chi sono
 
 <p align="center">
 <strong>Pietro Cammise</strong><br/>
@@ -18,7 +18,7 @@ Cerco un ruolo da Data &amp; BI Analyst in Italia, anche ibrido o da remoto.
 
 ---
 
-## Languages & Tools
+## Linguaggi e strumenti
 
 <p align="center">
   <img src="https://img.shields.io/badge/Power_BI-DAX-f7c948?style=for-the-badge&logo=powerbi&logoColor=1a1a1a" alt="Power BI"/>
@@ -47,10 +47,10 @@ Cerco un ruolo da Data &amp; BI Analyst in Italia, anche ibrido o da remoto.
 | Progetto | Descrizione | Stack | Link |
 |---|---|---|---|
 | **retail-analytics-omnichannel** | Analisi delle vendite di una rete di negozi con canale online: API REST documentate, modello a stella per Power BI, ciclo serale con n8n, assistente KPI con Spring AI, previsioni a 28 giorni, terminale POS simulato. Dati sintetici. | Java 21, Spring Boot 4, MySQL, React, Power BI, n8n | [Codice](https://github.com/Auticad/retail-analytics-omnichannel) · [Sito](https://auticad.github.io/retail-analytics-omnichannel/) |
-| **kpi-in-tasca** | PWA con la dashboard vendite per negozio, utilizzabile offline, con pipeline dati e indicatore dell'età dei dati. Dati sintetici esportati da retail-analytics-omnichannel. | PWA, TypeScript, PowerShell | [Codice](https://github.com/Auticad/kpi-in-tasca) · [Sito](https://auticad.github.io/kpi-in-tasca/) |
-| **wind-power-analytics-fabric** | Pipeline dati end-to-end su Microsoft Fabric: architettura Medallion (Bronze, Silver, Gold), schema a stella in Delta Lake e quattro report Power BI sulla produzione di un parco eolico simulato. | Microsoft Fabric, PySpark, Delta Lake, Power BI | [Codice](https://github.com/Auticad/wind-power-analytics-fabric) · [Sito](https://auticad.github.io/wind-power-analytics-fabric/) <!-- SEGNAPOSTO: GitHub Pages da creare --> |
-| **analisi-kpi-abbigliamento** | Tre scenari di analisi settimanale dei KPI di un negozio di abbigliamento. Dati sintetici. | KPI retail, analisi dati | [Codice](https://github.com/Auticad/analisi-kpi-abbigliamento) · [Sito](https://auticad.github.io/analisi-kpi-abbigliamento/) <!-- SEGNAPOSTO: GitHub Pages da creare --> |
-| **pandas-amazon-sales-lab** | 23 esercizi di pulizia e analisi su circa 129 mila righe di e-commerce, con output e spiegazioni in italiano. | Python, Pandas, Jupyter | [Codice](https://github.com/Auticad/pandas-amazon-sales-lab) · [Sito](https://auticad.github.io/pandas-amazon-sales-lab/) <!-- SEGNAPOSTO: GitHub Pages da creare --> |
+| **kpi-in-tasca** | PWA con la dashboard vendite per negozio, utilizzabile offline, con pipeline dati e indicatore dell'età dei dati. Dati sintetici esportati da retail-analytics-omnichannel. | PWA, TypeScript, Python, PowerShell | [Codice](https://github.com/Auticad/kpi-in-tasca) · [Sito](https://auticad.github.io/kpi-in-tasca/) |
+| **wind-power-analytics-fabric** | Pipeline dati end-to-end su Microsoft Fabric: architettura Medallion (Bronze, Silver, Gold), schema a stella in Delta Lake e due report Power BI sulla produzione di un parco eolico simulato. | Microsoft Fabric, PySpark, Delta Lake, Power BI | [Codice](https://github.com/Auticad/wind-power-analytics-fabric) · [Sito](https://auticad.github.io/wind-power-analytics-fabric/) |
+| **analisi-kpi-abbigliamento** | Tre modi di automatizzare l'analisi settimanale dei KPI di una catena di tre negozi di abbigliamento: Excel con Power Query (guida), Power BI (guida) e Python con n8n (codice funzionante). Dati sintetici. | Excel, Power Query, Power BI, Python, n8n | [Codice](https://github.com/Auticad/analisi-kpi-abbigliamento) · [Sito](https://auticad.github.io/analisi-kpi-abbigliamento/) |
+| **pandas-amazon-sales-lab** | 23 esercizi di pulizia e analisi su circa 129 mila righe di e-commerce, con output e spiegazioni in italiano. | Python, Pandas | [Codice](https://github.com/Auticad/pandas-amazon-sales-lab) · [Sito](https://auticad.github.io/pandas-amazon-sales-lab/) |
 | **retail-insight-api** | Gestionale retail con 29 funzioni (KPI, confronto like for like, promozioni, soglia di riordino) e chatbot che risponde solo sul contenuto del database, tramite un utente a sola lettura. 177 test unitari e 47 di integrazione. | Spring Boot 4, Spring AI, PostgreSQL, pgvector, React | [Codice](https://github.com/Auticad/retail-insight-api) · [Sito](https://auticad.github.io/retail-insight-api/) |
 | **cv_cammise** | Il CV ufficiale, pubblicato come sito statico. | HTML, GitHub Pages, GitHub Actions | [Codice](https://github.com/Auticad/cv_cammise) · [Sito](https://auticad.github.io/cv_cammise/) |
 | **CV-Portfolio-Web** | Portfolio interattivo con i progetti e le competenze. | HTML, CSS, JavaScript | [Codice](https://github.com/Auticad/CV-Portfolio-Web) · [Sito](https://auticad.github.io/CV-Portfolio-Web/) |
@@ -61,7 +61,8 @@ Cerco un ruolo da Data &amp; BI Analyst in Italia, anche ibrido o da remoto.
 
 | Competenza | Dove la trovi |
 |---|---|
-| Power BI, DAX, modello a stella | [retail-analytics-omnichannel](https://github.com/Auticad/retail-analytics-omnichannel), [wind-power-analytics-fabric](https://github.com/Auticad/wind-power-analytics-fabric) |
+| Power BI e DAX | [retail-analytics-omnichannel](https://github.com/Auticad/retail-analytics-omnichannel) |
+| Modello a stella | [retail-analytics-omnichannel](https://github.com/Auticad/retail-analytics-omnichannel), [wind-power-analytics-fabric](https://github.com/Auticad/wind-power-analytics-fabric) (Delta Lake) |
 | Microsoft Fabric, PySpark, Delta Lake | [wind-power-analytics-fabric](https://github.com/Auticad/wind-power-analytics-fabric) |
 | SQL (MySQL, PostgreSQL) | [retail-analytics-omnichannel](https://github.com/Auticad/retail-analytics-omnichannel), [retail-insight-api](https://github.com/Auticad/retail-insight-api) |
 | Python e Pandas | [pandas-amazon-sales-lab](https://github.com/Auticad/pandas-amazon-sales-lab) |
@@ -76,8 +77,8 @@ Cerco un ruolo da Data &amp; BI Analyst in Italia, anche ibrido o da remoto.
 
 ## In corso
 
-- Cerco un ruolo da Data & BI Analyst in Italia, anche ibrido o da remoto.
-- Rifinisco i repository vetrina: documentazione, screenshot e demo.
+- Completo lo scenario B (Power BI) di analisi-kpi-abbigliamento con il file `.pbix`.
+- Rifinisco wind-power-analytics-fabric: misure DAX documentate e due report aggiuntivi.
 
 ---
 
